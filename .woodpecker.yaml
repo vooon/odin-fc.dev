@@ -1,0 +1,39 @@
+# Builds the site with Microbook and syncs it to an S3 bucket.
+#   pull_request -> build only (checks the site renders and links resolve)
+#   push to master / manual -> build + sync to the bucket
+#
+# Repo secrets (Woodpecker UI): hugo_s3_endpoint, hugo_s3_access_key,
+# hugo_s3_secret_key (a user with write access to the bucket below).
+when:
+  - event: [push, pull_request, manual]
+    branch: master
+
+steps:
+  build:
+    image: docker.io/library/node:22-alpine
+    commands:
+      - npm ci --ignore-scripts --no-audit --no-fund
+      - npm run build
+
+  deploy:
+    image: docker.io/rclone/rclone:1.71.2
+    when:
+      - event: [push, manual]
+        branch: master
+    environment:
+      S3_BUCKET: microbook-odin-fc-dev
+      # rclone remote "s3", configured entirely from env.
+      RCLONE_CONFIG_S3_TYPE: s3
+      RCLONE_CONFIG_S3_PROVIDER: Ceph
+      RCLONE_CONFIG_S3_FORCE_PATH_STYLE: "true"
+      RCLONE_CONFIG_S3_ACL: public-read
+      RCLONE_CONFIG_S3_ENDPOINT:
+        from_secret: hugo_s3_endpoint
+      RCLONE_CONFIG_S3_ACCESS_KEY_ID:
+        from_secret: hugo_s3_access_key
+      RCLONE_CONFIG_S3_SECRET_ACCESS_KEY:
+        from_secret: hugo_s3_secret_key
+    commands:
+      # --checksum: every build rewrites mtimes, so compare by content.
+      # No -v: the transfer log would print the endpoint.
+      - rclone sync --checksum --delete-after --stats-one-line --exclude .microbook _site/ "s3:$S3_BUCKET"

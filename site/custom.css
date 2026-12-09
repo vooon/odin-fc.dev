@@ -1,0 +1,11 @@
+/* Site-wide additions to Microbook's built-in style; linked from every SUMMARY.md. */
+
+/* The Latin/Cyrillic switch in the Serbian header (sr/translit.js). */
+#script-toggle {
+	font: inherit;
+	color: var(--link);
+	background: none;
+	border: 0;
+	padding: 0;
+	cursor: pointer;
+}

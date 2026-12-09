@@ -1,0 +1,12 @@
+{
+  "name": "odin-fc.dev",
+  "private": true,
+  "description": "Source of https://odin-fc.dev/",
+  "scripts": {
+    "build": "microbook build site --out _site",
+    "serve": "microbook serve site --out _site"
+  },
+  "devDependencies": {
+    "microbook": "0.2.0"
+  }
+}
