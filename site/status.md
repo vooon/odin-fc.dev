@@ -1,10 +1,14 @@
 # Status
 
-Updated 9 December 2026.
+Updated 26 December 2026.
 
 Everything here is a bench result. Nothing has flown yet.
 
+The [first Protos R1 schematic](protos-r1-2026-12-26.pdf) is ready for [review](https://github.com/vooon/odin-hw/issues). PCB layout comes next.
+
 ## Works
+
+**Motors on the SG2002.** The C906 drove all four motors through a 4-in-1 ESC with DShot300 at 1 kHz. Bidirectional DShot returned thousands of valid replies per motor without an error. In a separate test the on-chip 8051 drove one motor and read its electrical RPM as the throttle changed.
 
 **Linux side**, on the Milk-V Duo 256M (SG2002):
 
@@ -28,9 +32,8 @@ Everything here is a bench result. Nothing has flown yet.
 
 ## Not yet
 
-- Our firmware on the SG2002's real-time core.
+- All four motors running together on the 8051.
 - An IMU read at a fixed rate, with jitter measured under load.
-- Bidirectional DShot and a real ESC.
 - The flight firmware.
 - Our own board.
 - A flight.
@@ -39,5 +42,5 @@ Everything here is a bench result. Nothing has flown yet.
 
 1. Prove every interface on the bench prototype.
 2. Port the flight code to the real-time core.
-3. Design our own board for a 2-inch-class cinewhoop, in 2027.
+3. Lay out and test Protos R1 for a 2-inch-class cinewhoop in 2027.
 4. An all-in-one board for 1S whoops.
