@@ -12,6 +12,8 @@ under `site/` becomes a page, everything else is copied as is.
 - `SUMMARY.md` (sidebar, page title, description, language) and `HEADER.md`
   (top bar with the language links) exist once per language; `FOOTER.md` is
   shared.
+- `site/odin-logo-on-{light,dark}.svg`: the header logo, one per colour theme;
+  `site/favicon.svg`: the tab icon.
 - `site/custom.css`: additions to Microbook's built-in style.
 - `site/sr/translit.js`: the Latin/Cyrillic switch.
 

@@ -9,3 +9,11 @@
 	padding: 0;
 	cursor: pointer;
 }
+
+/* Header logo. The SVG has its own margin, so pull it in to line up with the text. */
+body > header .logo img {
+	display: block;
+	width: auto;
+	height: 3.5rem;
+	margin: -.375rem;
+}
