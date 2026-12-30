@@ -1,6 +1,6 @@
 # Status
 
-Updated 26 December 2026.
+Updated 30 December 2026.
 
 Everything here is a bench result. Nothing has flown yet.
 
@@ -29,6 +29,8 @@ The [first Protos R1 schematic](protos-r1-2026-12-26.pdf) is ready for [review](
 | Serial ports | No errors up to 1.56 Mbaud |
 
 **Prototype wiring**, checked from Linux: CRSF from the ExpressLRS receiver at 1562500 baud with telemetry back to the radio, and the MPU-6500 and BMP280 on SPI.
+
+**Flight stack:** the [odin-fc](https://github.com/vooon/odin-fc) repository is open. Its firmware skeleton for the real-time core passes its tests in the QEMU emulator and has not run on the board yet.
 
 ## Not yet
 

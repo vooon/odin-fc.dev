@@ -47,7 +47,7 @@ The rule behind the split: no reboot in mid-flight. If Linux fails, the real-tim
 
 - [odin-os](https://github.com/vooon/odin-os) is the system the flight stack runs in. It is built with Buildroot and has a read-only root, A/B update slots and updates through a web page over USB.
 - It runs mainline U-Boot and mainline Linux 7.3, with Sophgo's video drivers ported in [odin-osdrv](https://github.com/vooon/odin-osdrv).
-- The flight stack, `odin-fc`, is not started yet. The plan is to port [Flix](https://github.com/okalachev/flix) to the real-time core.
+- [odin-fc](https://github.com/vooon/odin-fc) is the flight stack, just started. It has a FreeRTOS firmware skeleton for the real-time core and the DShot program for the on-chip 8051; it does not fly yet. The plan is to port [Flix](https://github.com/okalachev/flix) to it.
 
 ## Author
 

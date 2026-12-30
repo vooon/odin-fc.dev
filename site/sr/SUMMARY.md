@@ -15,6 +15,7 @@ lang: sr
 
 ## Софтвер
 
+- [odin-fc](https://github.com/vooon/odin-fc)
 - [odin-os](https://github.com/vooon/odin-os)
 - [odin-param](https://github.com/vooon/odin-param)
 - [odin-freertos](https://github.com/vooon/odin-freertos)
