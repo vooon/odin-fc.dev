@@ -47,7 +47,7 @@
 
 - [odin-os](https://github.com/vooon/odin-os) је систем у ком ради софтвер за лет. Гради се Buildroot-ом; коренски систем датотека је само за читање, постоје два слота A/B и ажурирање преко веб-странице по USB-у.
 - У њему раде главни U-Boot и главни Linux 7.3, а Sophgo видео-драјвери су пренети на њега у [odin-osdrv](https://github.com/vooon/odin-osdrv).
-- [odin-fc](https://github.com/vooon/odin-fc) је софтвер за лет, рад је тек почео. Садржи костур фирмвера на FreeRTOS-у за језгро за реално време и DShot програм за уграђено језгро 8051; још не може да лети. План је да се [Flix](https://github.com/okalachev/flix) пренесе на њега.
+- [odin-fc](https://github.com/vooon/odin-fc) је софтвер за лет, рад је тек почео. Садржи костур фирмвера на FreeRTOS-у за језгро за реално време и DShot програм за уграђено језгро 8051; још не може да лети. Код за лет биће наш, уз идеје из пројеката [Flix](https://github.com/okalachev/flix) и ArduPilot.
 
 ## Аутор
 

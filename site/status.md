@@ -43,6 +43,6 @@ The [first Protos R1 schematic](protos-r1-2026-12-26.pdf) is ready for [review](
 ## Plan
 
 1. Prove every interface on the bench prototype.
-2. Port the flight code to the real-time core.
+2. Write the flight code for the real-time core.
 3. Lay out and test Protos R1 for a 2-inch-class cinewhoop in 2027.
 4. An all-in-one board for 1S whoops.
